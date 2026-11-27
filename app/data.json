@@ -1,0 +1,475 @@
+{
+ "asOf": "2026-11-26",
+ "bills": [
+  {
+   "amount": 1850.0,
+   "autopay": true,
+   "due": "2026-11-01",
+   "id": "b01",
+   "name": "Rent",
+   "paid": true
+  },
+  {
+   "amount": 520.0,
+   "autopay": true,
+   "due": "2026-11-01",
+   "id": "b02",
+   "name": "Daycare",
+   "paid": true
+  },
+  {
+   "amount": 79.99,
+   "autopay": true,
+   "due": "2026-11-03",
+   "id": "b03",
+   "name": "Internet",
+   "paid": true
+  },
+  {
+   "amount": 132.4,
+   "autopay": false,
+   "due": "2026-11-12",
+   "id": "b04",
+   "name": "Electric",
+   "paid": true
+  },
+  {
+   "amount": 310.0,
+   "autopay": false,
+   "due": "2026-11-28",
+   "id": "b05",
+   "name": "Credit card",
+   "paid": false
+  }
+ ],
+ "currency": "USD",
+ "earners": [
+  {
+   "name": "Andi Hartono",
+   "role": "Software engineer"
+  },
+  {
+   "name": "Sari Hartono",
+   "role": "School teacher"
+  }
+ ],
+ "entries": [
+  {
+   "amount": 1850.0,
+   "category": "housing",
+   "date": "2026-11-01",
+   "description": "November rent",
+   "id": "e01",
+   "payer": "Andi Hartono"
+  },
+  {
+   "amount": 520.0,
+   "category": "childcare",
+   "date": "2026-11-01",
+   "description": "Daycare \u2014 November",
+   "id": "e02",
+   "payer": "Andi Hartono"
+  },
+  {
+   "amount": 148.2,
+   "category": "groceries",
+   "date": "2026-11-02",
+   "description": "Weekly shop \u2014 Whole Foods",
+   "id": "e03",
+   "payer": "Sari Hartono"
+  },
+  {
+   "amount": 79.99,
+   "category": "housing",
+   "date": "2026-11-03",
+   "description": "Fiber internet",
+   "id": "e04",
+   "payer": "Andi Hartono"
+  },
+  {
+   "amount": 38.2,
+   "category": "health",
+   "date": "2026-11-03",
+   "description": "Pharmacy \u2014 cold medicine",
+   "id": "e05",
+   "payer": "Sari Hartono"
+  },
+  {
+   "amount": 42.3,
+   "category": "home",
+   "date": "2026-11-04",
+   "description": "Cleaning supplies",
+   "id": "e06",
+   "payer": "Sari Hartono"
+  },
+  {
+   "amount": 103.0,
+   "category": "housing",
+   "date": "2026-11-05",
+   "description": "Mobile plan \u2014 2 lines",
+   "id": "e07",
+   "payer": "Sari Hartono"
+  },
+  {
+   "amount": 28.5,
+   "category": "dining",
+   "date": "2026-11-05",
+   "description": "Lunch out \u2014 Sari",
+   "id": "e08",
+   "payer": "Sari Hartono"
+  },
+  {
+   "amount": 42.5,
+   "category": "childcare",
+   "date": "2026-11-06",
+   "description": "School lunch \u2014 kids",
+   "id": "e09",
+   "payer": "Sari Hartono"
+  },
+  {
+   "amount": 127.0,
+   "category": "transport",
+   "date": "2026-11-08",
+   "description": "Metro pass \u2014 Sari",
+   "id": "e10",
+   "payer": "Sari Hartono"
+  },
+  {
+   "amount": 46.2,
+   "category": "dining",
+   "date": "2026-11-08",
+   "description": "Pizza night",
+   "id": "e11",
+   "payer": "Andi Hartono"
+  },
+  {
+   "amount": 212.3,
+   "category": "groceries",
+   "date": "2026-11-09",
+   "description": "Bulk buy \u2014 Costco",
+   "id": "e12",
+   "payer": "Sari Hartono"
+  },
+  {
+   "amount": 48.2,
+   "category": "housing",
+   "date": "2026-11-10",
+   "description": "Water bill",
+   "id": "e13",
+   "payer": "Andi Hartono"
+  },
+  {
+   "amount": 45.0,
+   "category": "health",
+   "date": "2026-11-10",
+   "description": "Gym \u2014 monthly",
+   "id": "e14",
+   "payer": "Andi Hartono"
+  },
+  {
+   "amount": 38.75,
+   "category": "transport",
+   "date": "2026-11-11",
+   "description": "Fuel \u2014 Shell",
+   "id": "e15",
+   "payer": "Andi Hartono"
+  },
+  {
+   "amount": 132.4,
+   "category": "housing",
+   "date": "2026-11-12",
+   "description": "Electric bill",
+   "id": "e16",
+   "payer": "Sari Hartono"
+  },
+  {
+   "amount": 68.0,
+   "category": "childcare",
+   "date": "2026-11-13",
+   "description": "Kids shoes",
+   "id": "e17",
+   "payer": "Sari Hartono"
+  },
+  {
+   "amount": 32.5,
+   "category": "personal",
+   "date": "2026-11-14",
+   "description": "Movie night",
+   "id": "e18",
+   "payer": "Sari Hartono"
+  },
+  {
+   "amount": 86.4,
+   "category": "dining",
+   "date": "2026-11-15",
+   "description": "Dinner out \u2014 family",
+   "id": "e19",
+   "payer": "Andi Hartono"
+  },
+  {
+   "amount": 85.0,
+   "category": "health",
+   "date": "2026-11-16",
+   "description": "Dentist copay",
+   "id": "e20",
+   "payer": "Sari Hartono"
+  },
+  {
+   "amount": 45.2,
+   "category": "transport",
+   "date": "2026-11-17",
+   "description": "Fuel \u2014 Shell",
+   "id": "e21",
+   "payer": "Andi Hartono"
+  },
+  {
+   "amount": 36.2,
+   "category": "home",
+   "date": "2026-11-17",
+   "description": "Storage bins",
+   "id": "e22",
+   "payer": "Sari Hartono"
+  },
+  {
+   "amount": 96.5,
+   "category": "housing",
+   "date": "2026-11-18",
+   "description": "Heating gas",
+   "id": "e23",
+   "payer": "Andi Hartono"
+  },
+  {
+   "amount": 128.6,
+   "category": "groceries",
+   "date": "2026-11-19",
+   "description": "Weekly shop \u2014 Trader Joe's",
+   "id": "e24",
+   "payer": "Andi Hartono"
+  },
+  {
+   "amount": 45.0,
+   "category": "personal",
+   "date": "2026-11-19",
+   "description": "Haircut \u2014 Andi",
+   "id": "e25",
+   "payer": "Andi Hartono"
+  },
+  {
+   "amount": 74.5,
+   "category": "childcare",
+   "date": "2026-11-20",
+   "description": "After-school club",
+   "id": "e26",
+   "payer": "Andi Hartono"
+  },
+  {
+   "amount": 210.0,
+   "category": "transport",
+   "date": "2026-11-20",
+   "description": "Car service \u2014 oil change",
+   "id": "e27",
+   "payer": "Andi Hartono"
+  },
+  {
+   "amount": 64.3,
+   "category": "dining",
+   "date": "2026-11-21",
+   "description": "Brunch \u2014 Saturday",
+   "id": "e28",
+   "payer": "Andi Hartono"
+  },
+  {
+   "amount": 65.0,
+   "category": "health",
+   "date": "2026-11-21",
+   "description": "Eye exam",
+   "id": "e29",
+   "payer": "Sari Hartono"
+  },
+  {
+   "amount": 168.75,
+   "category": "groceries",
+   "date": "2026-11-22",
+   "description": "Thanksgiving groceries",
+   "id": "e30",
+   "payer": "Sari Hartono"
+  },
+  {
+   "amount": 184.0,
+   "category": "childcare",
+   "date": "2026-11-23",
+   "description": "Winter coats \u2014 kids",
+   "id": "e31",
+   "payer": "Sari Hartono"
+  },
+  {
+   "amount": 58.9,
+   "category": "home",
+   "date": "2026-11-23",
+   "description": "Thanksgiving table decor",
+   "id": "e32",
+   "payer": "Sari Hartono"
+  },
+  {
+   "amount": 52.4,
+   "category": "transport",
+   "date": "2026-11-24",
+   "description": "Fuel \u2014 Shell",
+   "id": "e33",
+   "payer": "Andi Hartono"
+  },
+  {
+   "amount": 52.75,
+   "category": "dining",
+   "date": "2026-11-24",
+   "description": "Takeout \u2014 Tuesday",
+   "id": "e34",
+   "payer": "Sari Hartono"
+  },
+  {
+   "amount": 86.5,
+   "category": "groceries",
+   "date": "2026-11-24",
+   "description": "Thanksgiving wine & extras",
+   "id": "e35",
+   "payer": "Sari Hartono"
+  },
+  {
+   "amount": 15.99,
+   "category": "personal",
+   "date": "2026-11-25",
+   "description": "Streaming \u2014 monthly",
+   "id": "e36",
+   "payer": "Sari Hartono"
+  },
+  {
+   "amount": 68.0,
+   "category": "home",
+   "date": "2026-11-25",
+   "description": "Holiday lights",
+   "id": "e37",
+   "payer": "Andi Hartono"
+  },
+  {
+   "amount": 149.0,
+   "category": "home",
+   "date": "2026-11-25",
+   "description": "New vacuum",
+   "id": "e38",
+   "payer": "Andi Hartono"
+  },
+  {
+   "amount": 95.0,
+   "category": "personal",
+   "date": "2026-11-25",
+   "description": "Concert tickets",
+   "id": "e39",
+   "payer": "Sari Hartono"
+  },
+  {
+   "amount": 98.0,
+   "category": "dining",
+   "date": "2026-11-26",
+   "description": "Thanksgiving dinner out",
+   "id": "e40",
+   "payer": "Andi Hartono"
+  },
+  {
+   "amount": 31.5,
+   "category": "transport",
+   "date": "2026-11-26",
+   "description": "Thanksgiving rideshare",
+   "id": "e41",
+   "payer": "Sari Hartono"
+  },
+  {
+   "amount": 75.0,
+   "category": "health",
+   "date": "2026-11-26",
+   "description": "Pharmacy \u2014 vitamins",
+   "id": "e42",
+   "payer": "Andi Hartono"
+  }
+ ],
+ "envelopes": [
+  {
+   "cap": 2500,
+   "id": "housing",
+   "name": "Housing & Utilities"
+  },
+  {
+   "cap": 850,
+   "id": "groceries",
+   "name": "Groceries & Pantry"
+  },
+  {
+   "cap": 560,
+   "id": "transport",
+   "name": "Transport & Fuel"
+  },
+  {
+   "cap": 950,
+   "id": "childcare",
+   "name": "Childcare & Family"
+  },
+  {
+   "cap": 350,
+   "id": "dining",
+   "name": "Dining & Coffee"
+  },
+  {
+   "cap": 360,
+   "id": "health",
+   "name": "Health & Wellness"
+  },
+  {
+   "cap": 400,
+   "id": "home",
+   "name": "Home & Supplies"
+  },
+  {
+   "cap": 240,
+   "id": "personal",
+   "name": "Personal & Fun"
+  }
+ ],
+ "goals": [
+  {
+   "id": "g01",
+   "name": "Emergency fund",
+   "saved": 7450,
+   "target": 12000
+  },
+  {
+   "id": "g02",
+   "name": "Family vacation",
+   "saved": 1875,
+   "target": 3500
+  },
+  {
+   "id": "g03",
+   "name": "New car down payment",
+   "saved": 2300,
+   "target": 8000
+  }
+ ],
+ "household": "Keluarga Hartono",
+ "income": [
+  {
+   "amount": 5400,
+   "source": "Andi Hartono \u2014 Salary"
+  },
+  {
+   "amount": 2700,
+   "source": "Sari Hartono \u2014 Salary"
+  },
+  {
+   "amount": 500,
+   "source": "Andi Hartono \u2014 Freelance stipend"
+  }
+ ],
+ "month": "2026-11",
+ "monthLabel": "November 2026",
+ "monthStartDay": 1,
+ "site": "RumahLedger"
+}
